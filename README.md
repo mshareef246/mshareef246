@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mshareef246/mshareef246** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mohammed Anas Shareef
 
-Here are some ideas to get you started:
+### Computer Science & Engineering · AI/ML · Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mshareef246)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/mohammed-anas-shareef-94a525376)
+
+</div>
+
+---
+
+## About
+
+Computer Science & Engineering student interested in software development,
+artificial intelligence and machine learning.
+
+Currently focused on strengthening programming fundamentals and building
+practical projects.
+
+---
+
+## Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,js,html,css,git,github,vscode" />
+
+</div>
+
+---
