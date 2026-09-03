@@ -4,25 +4,27 @@
 
 ### Computer Science & Engineering · AI/ML · Software Development
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mshareef246)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-anas-shareef-94a525376/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-mshareef246.vercel.app/)
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&duration=3000&pause=1000&color=8B0000&center=true&vCenter=true&width=500&lines=Building+AI.;Building+Software.;Always+Learning." />
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-0b0b0b?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/mshareef246)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0b0b?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/mohammed-anas-shareef-94a525376/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://portfolio-mshareef246.vercel.app/)
 
 </div>
 
 ---
 
-## About
+### About Me
 
-Computer Science & Engineering student interested in software development,
-artificial intelligence and machine learning.
+I'm a Computer Science & Engineering student interested in **AI, machine learning and software development**.
 
-Currently focused on strengthening programming fundamentals and building
-practical projects.
+Currently learning, experimenting and building practical projects.
 
 ---
 
-## Technologies
+### Tech Stack
 
 <div align="center">
 
@@ -31,3 +33,13 @@ practical projects.
 </div>
 
 ---
+
+<div align="center">
+
+**Currently building things that make me better at building things.**
+
+<br>
+
+[**→ Explore my portfolio**](https://portfolio-mshareef246.vercel.app/)
+
+</div>
